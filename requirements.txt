@@ -3,6 +3,5 @@ fastapi
 httpx
 PyYAML
 #
-can
 can-isotp
 #py-uds
